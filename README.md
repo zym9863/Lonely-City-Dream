@@ -1,3 +1,5 @@
+[English](./README_EN.md) | [中文](./README.md)
+
 # 孤城梦 (Lonely City Dream)
 
 一个基于Three.js的交互式三维场景叙事体验，融合古诗词意境与现代3D技术，创造沉浸式的文化艺术体验。
