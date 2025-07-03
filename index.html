@@ -1,13 +1,35 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + TS</title>
+    <title>孤城梦 - Lonely City Dream</title>
+    <meta name="description" content="一个基于Three.js的交互式三维场景叙事体验" />
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <div id="loading-screen">
+        <div class="loading-content">
+          <h1>孤城梦</h1>
+          <div class="loading-spinner"></div>
+          <p>正在加载场景...</p>
+        </div>
+      </div>
+      <div id="game-container" style="display: none;">
+        <canvas id="three-canvas"></canvas>
+        <div id="ui-overlay">
+          <div id="lyrics-display"></div>
+          <div id="controls-panel">
+            <button id="toggle-audio">🔊</button>
+            <button id="reset-scene">🔄</button>
+            <button id="settings-btn">⚙️</button>
+            <button id="performance-btn">📊</button>
+            <button id="toggle-help">❓</button>
+          </div>
+        </div>
+      </div>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
